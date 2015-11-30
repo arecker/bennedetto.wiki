@@ -1,1 +1,1 @@
-A page for all things in the codebase that make you wonder _WTF, man..._
+A page for explaining the reasoning behind code or design decisions that seem strange at first glance.
